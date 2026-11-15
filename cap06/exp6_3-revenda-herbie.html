@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revenda Herbie</title>
+    <link rel="stylesheet" href="estilos.css">
+    <!-- defer: só executa o JS depois que o HTML inteiro foi carregado -->
+    <script src="exp6_3-revenda-herbie.js" defer></script>
+</head>
+<body>
+    <img src="ex6_3.jpg" alt="Revenda Herbie" class="alta">
+    <h1>Revenda Herbie</h1>
+    <form>
+        <p>Modelo:
+            <input type="text" id="inModelo" required autofocus>
+        </p>
+        <p>Preço:
+            <input type="number" id="inPreco" step="0.01" required>
+        </p>
+        <p>
+            <input type="submit" value="Adicionar" id="btAdicionar">
+            <input type="button" value="Listar Todos" id="btListar">
+            <input type="button" value="Filtrar por Preço" id="btFiltrar">
+        </p>
+    </form>
+    <pre></pre>
+</body>
+</html>
